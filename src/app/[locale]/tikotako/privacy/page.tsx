@@ -29,7 +29,7 @@ const en: Policy = {
     {
       title: "What we do not collect",
       list: [
-        "We do not ask for a name, age, email address, photo, voice recording or location.",
+        "We do not ask the child for a name, age, email address, photo, voice recording or location.",
         "There is no account and no sign-in.",
         "There are no ads, analytics or tracking tools.",
         "The app does not ask for access to the microphone, camera or location.",
@@ -39,12 +39,15 @@ const en: Policy = {
       title: "Use of the internet",
       text: [
         "The app does not connect to the internet and works offline. Only the privacy link in the parent area opens this page in the device's browser, when a parent taps it.",
+        "The \"Send the report by e-mail\" button in the parent area opens the usage report as a draft in the parent's own email app. The parent sends the email; the report never comes to us, and the app sends nothing by itself.",
       ],
     },
     {
       title: "Information kept on the device",
       text: [
         "The chosen language, the sound setting and the progress in the game (finished letters, collection, time of the next review) are kept on the device only. They are never sent to us.",
+        "What a parent chooses to enter, the parent PIN and the email address for the report, also stays on the device only.",
+        "So that the parent can see it, the app also keeps the usage times of the last 60 days on the device: minutes in the app, on each letter, in the games, in the zoo and in the room. Times older than 60 days are deleted.",
       ],
       list: [
         "The \"Reset progress\" button in the parent area deletes the progress of the chosen language.",
@@ -83,7 +86,7 @@ const tr: Policy = {
     {
       title: "Ne toplamıyoruz",
       list: [
-        "Ad, yaş, e-posta, fotoğraf, ses kaydı veya konum istemiyoruz.",
+        "Çocuktan ad, yaş, e-posta, fotoğraf, ses kaydı veya konum istemiyoruz.",
         "Hesap açılmaz, giriş yapılmaz.",
         "Reklam, analiz veya izleme aracı yoktur.",
         "Mikrofon, kamera ve konum izni istenmez.",
@@ -93,12 +96,15 @@ const tr: Policy = {
       title: "İnternet kullanımı",
       text: [
         "Uygulama internete bağlanmaz ve çevrimdışı çalışır. Yalnızca veli alanındaki gizlilik bağlantısı, veli dokunduğunda bu sayfayı cihazın tarayıcısında açar.",
+        "Veli alanındaki \"Raporu e-postayla gönder\" düğmesi, kullanım raporunu velinin kendi e-posta uygulamasında hazır bir taslak olarak açar. E-postayı veli gönderir; rapor bize gelmez, uygulama kendi başına hiçbir şey göndermez.",
       ],
     },
     {
       title: "Cihazda tutulan bilgiler",
       text: [
         "Seçilen dil, ses ayarı ve oyundaki ilerleme (bitirilen harfler, koleksiyon, tekrar zamanı) yalnızca cihazda tutulur. Bize gönderilmez.",
+        "Velinin isteğe bağlı olarak girdiği veli şifresi ve rapor e-posta adresi de yalnızca cihazda kalır.",
+        "Velinin görebilmesi için uygulama, son 60 günün kullanım sürelerini de cihazda tutar: uygulamada, her harfte, oyunlarda, hayvanat bahçesinde ve odada geçen dakikalar. Bu süreler 60 günden eski olunca silinir.",
       ],
       list: [
         "Veli alanındaki \"İlerlemeyi sıfırla\" düğmesi, seçili dilin ilerlemesini siler.",
