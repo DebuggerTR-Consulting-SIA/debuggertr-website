@@ -85,6 +85,7 @@ export default function Footer() {
                 { href: "/services/abap", label: messages.nav.abap },
                 { href: "/services", label: messages.nav.services },
                 { href: "/products/adisora", label: messages.nav.adisora },
+                { href: "/products/tikotako", label: messages.nav.tikotako },
                 {
                   href: "https://candence-689ff.web.app/marketing",
                   label: "Candence ↗",

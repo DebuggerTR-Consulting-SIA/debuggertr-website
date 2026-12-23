@@ -12,6 +12,7 @@ import {
   Code,
   Link2,
   Store,
+  Pencil,
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n-context";
 import { localeHref } from "@/lib/i18n-routing";
@@ -25,6 +26,7 @@ const serviceIcons = [
 
 const productIcons = [
   { icon: Store, key: "adisora" as const, href: "/products/adisora" },
+  { icon: Pencil, key: "tikotako" as const, href: "/products/tikotako" },
 ];
 
 // Candence app (visual focus timer + AI study assistant) marketing page — external link, opens in a new tab.
