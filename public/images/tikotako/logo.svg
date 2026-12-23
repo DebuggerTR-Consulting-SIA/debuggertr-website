@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2576 591" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Tikotako wordmark. The dots sit where the app starts each letter. -->
+  <defs>
+    <!-- pathLength = 61 * dashes - 37, so that every line ends with a whole dash -->
+    <g id="T">
+      <g stroke="#191F37" stroke-width="166"><path d="M104 107H362M235 107V478"/></g>
+      <g stroke="#F96A5E" stroke-width="116"><path d="M104 107H362M235 107V478"/></g>
+      <g stroke="#FFFFFF" stroke-width="19" stroke-dasharray="24 37"><path pathLength="207" d="M145 107H376"/><path pathLength="329" d="M235 148V477"/></g>
+      <circle cx="97" cy="107" r="24" fill="#FEC903"/>
+    </g>
+    <g id="i">
+      <circle cx="510" cy="109" r="73" fill="#191F37"/><g stroke="#191F37" stroke-width="162"><path d="M502 250V485"/></g>
+      <circle cx="510" cy="109" r="49" fill="#F96A5E"/><g stroke="#F96A5E" stroke-width="112"><path d="M502 250V485"/></g>
+      <g stroke="#FFFFFF" stroke-width="19" stroke-dasharray="24 37"><path pathLength="207" d="M502 283V481"/></g>
+      <circle cx="502" cy="236" r="24" fill="#FEC903"/>
+    </g>
+    <g id="k">
+      <g stroke="#191F37" stroke-width="151"><path d="M665 95V491M848 217L695 350L846 489"/></g>
+      <g stroke="#F96A5E" stroke-width="101"><path d="M665 95V491M848 217L695 350L846 489"/></g>
+      <g stroke="#FFFFFF" stroke-width="19" stroke-dasharray="24 37"><path pathLength="329" d="M665 138V486"/><path pathLength="207" d="M851 214L711 335"/><path pathLength="207" d="M721 374L846 489"/></g>
+      <circle cx="665" cy="92" r="24" fill="#FEC903"/>
+    </g>
+    <g id="o">
+      <g stroke="#191F37" stroke-width="152"><ellipse cx="1071" cy="361" rx="128" ry="134"/></g>
+      <g stroke="#F96A5E" stroke-width="102"><ellipse cx="1071" cy="361" rx="128" ry="134"/></g>
+      <g stroke="#FFFFFF" stroke-width="19" stroke-dasharray="24 37"><path pathLength="695" d="M1121 238A128 134 0 1 0 1189 309"/></g>
+      <circle cx="1161" cy="265" r="24" fill="#FEC903"/>
+    </g>
+    <g id="t">
+      <g stroke="#191F37" stroke-width="156"><path d="M1372 108V425Q1372 491 1437 491M1296 222H1446"/></g>
+      <g stroke="#F96A5E" stroke-width="106"><path d="M1372 108V425Q1372 491 1437 491M1296 222H1446"/></g>
+      <g stroke="#FFFFFF" stroke-width="19" stroke-dasharray="24 37"><path pathLength="24" d="M1372 146V170"/><path pathLength="268" d="M1372 270V425Q1372 491 1437 491"/><path pathLength="146" d="M1298 222H1444"/></g>
+      <circle cx="1372" cy="100" r="24" fill="#FEC903"/>
+    </g>
+    <g id="a">
+      <g stroke="#191F37" stroke-width="152"><ellipse cx="1678" cy="361" rx="126" ry="130"/><path d="M1807 231V494"/></g>
+      <g stroke="#F96A5E" stroke-width="102"><ellipse cx="1678" cy="361" rx="126" ry="130"/><path d="M1807 231V494"/></g>
+      <g stroke="#FFFFFF" stroke-width="19" stroke-dasharray="24 37"><path pathLength="573" d="M1723 240A126 130 0 1 0 1768 452"/><path pathLength="268" d="M1807 233V494"/></g>
+      <circle cx="1765" cy="267" r="24" fill="#FEC903"/>
+    </g>
+  </defs>
+  <use xlink:href="#T"/><use xlink:href="#i"/><use xlink:href="#k"/><use xlink:href="#o"/><use xlink:href="#t"/><use xlink:href="#a"/><use xlink:href="#k" x="1288"/><use xlink:href="#o" x="1286"/>
+</svg>

@@ -83,11 +83,15 @@ export function SoftwareApplicationJsonLd({
   description,
   url,
   downloadUrls,
+  category = "BusinessApplication",
+  operatingSystem = "iOS, Android, Web",
 }: {
   name: string;
   description: string;
   url: string;
   downloadUrls: string[];
+  category?: string;
+  operatingSystem?: string;
 }) {
   const data = {
     "@context": "https://schema.org",
@@ -95,9 +99,9 @@ export function SoftwareApplicationJsonLd({
     name,
     description,
     url,
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "iOS, Android, Web",
-    downloadUrl: downloadUrls,
+    applicationCategory: category,
+    operatingSystem,
+    ...(downloadUrls.length > 0 && { downloadUrl: downloadUrls }),
     offers: {
       "@type": "Offer",
       price: "0",

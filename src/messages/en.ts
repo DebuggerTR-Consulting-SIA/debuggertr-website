@@ -7,6 +7,7 @@ const en = {
     abap: "ABAP Development",
     products: "Products",
     adisora: "Adisora",
+    tikotako: "Tikotako",
     references: "References",
     contact: "Contact",
   },
