@@ -15,7 +15,7 @@ const CONTACT = "info@debuggertr.com";
 const APP_STORE = { url: "https://apps.apple.com/app/id6849916088", live: false };
 const PLAY = {
   url: "https://play.google.com/store/apps/details?id=com.debuggertr.tikotako",
-  live: false,
+  live: true,
 };
 
 // Made for people who learn to read, and one of the two typefaces of the app.
