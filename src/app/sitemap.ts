@@ -21,6 +21,7 @@ const LOCALIZED: {
   { path: "/services/abap", priority: 0.9, changeFrequency: "monthly" },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" },
   { path: "/products/adisora", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/products/adisora-finans", priority: 0.8, changeFrequency: "monthly" },
   { path: "/products/tikotako", priority: 0.8, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.6, changeFrequency: "monthly" },
 ];

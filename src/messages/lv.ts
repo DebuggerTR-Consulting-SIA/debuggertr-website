@@ -7,6 +7,7 @@ const lv = {
     abap: "ABAP Izstrāde",
     products: "Produkti",
     adisora: "Adisora",
+    adisoraFinans: "Adisora Finans",
     tikotako: "Tikotako",
     references: "Atsauces",
     contact: "Kontakti",

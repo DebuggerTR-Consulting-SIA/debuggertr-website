@@ -12,6 +12,7 @@ import {
   Code,
   Link2,
   Store,
+  Landmark,
   Pencil,
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n-context";
@@ -26,6 +27,7 @@ const serviceIcons = [
 
 const productIcons = [
   { icon: Store, key: "adisora" as const, href: "/products/adisora" },
+  { icon: Landmark, key: "adisoraFinans" as const, href: "/products/adisora-finans" },
   { icon: Pencil, key: "tikotako" as const, href: "/products/tikotako" },
 ];
 

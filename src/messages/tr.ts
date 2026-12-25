@@ -7,6 +7,7 @@ const tr = {
     abap: "ABAP Geliştirme",
     products: "Ürünler",
     adisora: "Adisora",
+    adisoraFinans: "Adisora Finans",
     tikotako: "Tikotako",
     references: "Referanslar",
     contact: "İletişim",
