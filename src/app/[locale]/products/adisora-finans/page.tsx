@@ -9,7 +9,7 @@ import { content } from "./content";
 const PATH = "/products/adisora-finans";
 /** The product's own site: it carries the price, the privacy policy and, later, the store links. */
 const SITE = "https://finans.adisora.com";
-const CONTACT = "hello@adisora.com";
+const CONTACT = "debuggertr@gmail.com";
 const PARTS = [
   { name: "bills", height: 994 },
   { name: "invoice", height: 701 },
