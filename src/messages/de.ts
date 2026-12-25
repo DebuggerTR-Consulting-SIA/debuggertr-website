@@ -7,6 +7,7 @@ const de = {
     abap: "ABAP Entwicklung",
     products: "Produkte",
     adisora: "Adisora",
+    adisoraFinans: "Adisora Finans",
     tikotako: "Tikotako",
     references: "Referenzen",
     contact: "Kontakt",
