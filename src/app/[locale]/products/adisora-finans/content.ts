@@ -27,7 +27,7 @@ export const content: Record<Locale, FinansText> = {
     intro:
       "Adisora Finans is our finance app for small companies. It shows what is in the bank, who owes you and what you have to pay.",
     visit: "Visit finans.adisora.com",
-    soon: "Coming soon for iPhone, iPad, Android and the browser.",
+    soon: "In testing now, for iPhone, iPad, Android and the browser.",
     home: "The home page of the app: the balance of all accounts, what customers owe and what has to be paid",
     parts: [
       {
@@ -62,7 +62,7 @@ export const content: Record<Locale, FinansText> = {
     intro:
       "Adisora Finans, küçük şirketler için geliştirdiğimiz finans uygulamasıdır. Bankada ne olduğunu, kimin size borçlu olduğunu ve ne ödeyeceğinizi gösterir.",
     visit: "finans.adisora.com'a git",
-    soon: "Yakında iPhone, iPad, Android ve tarayıcıda.",
+    soon: "Şu an testte: iPhone, iPad, Android ve tarayıcı.",
     home: "Uygulamanın ana sayfası: bütün hesapların bakiyesi, müşterilerin borcu ve ödenecekler",
     parts: [
       {
@@ -97,7 +97,7 @@ export const content: Record<Locale, FinansText> = {
     intro:
       "Adisora Finans ir mūsu finanšu lietotne maziem uzņēmumiem. Tā parāda, cik ir bankā, kas jums ir parādā un kas jums jāmaksā.",
     visit: "Atvērt finans.adisora.com",
-    soon: "Drīzumā iPhone, iPad, Android ierīcēs un pārlūkā.",
+    soon: "Pašlaik tiek testēts: iPhone, iPad, Android un pārlūks.",
     home: "Lietotnes sākumlapa: visu kontu atlikums, klientu parādi un gaidāmie maksājumi",
     parts: [
       {
@@ -132,7 +132,7 @@ export const content: Record<Locale, FinansText> = {
     intro:
       "Adisora Finans ist unsere Finanz-App für kleine Firmen. Sie zeigt, was auf der Bank liegt, wer Ihnen Geld schuldet und was Sie zahlen müssen.",
     visit: "finans.adisora.com öffnen",
-    soon: "Demnächst für iPhone, iPad, Android und im Browser.",
+    soon: "Zurzeit im Test: iPhone, iPad, Android und Browser.",
     home: "Die Startseite der App: der Stand aller Konten, offene Rechnungen und anstehende Zahlungen",
     parts: [
       {
