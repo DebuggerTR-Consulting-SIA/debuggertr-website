@@ -18,7 +18,7 @@ const en: Policy = {
   title: "Tikotako Privacy Policy",
   description:
     "Tikotako, the letter writing game for children, does not collect, store or share any personal data.",
-  date: "Effective date: 23 December 2026",
+  date: "Effective date: 27 December 2026",
   intro:
     "Tikotako is a letter writing game for children aged 4 to 7. It is developed by DebuggerTR Consulting SIA.",
   sections: [
@@ -46,7 +46,7 @@ const en: Policy = {
       title: "Information kept on the device",
       text: [
         "The chosen language, the sound setting and the progress in the game (finished letters, collection, time of the next review) are kept on the device only. They are never sent to us.",
-        "Up to four children can play on one device. The app knows each child only by an animal picture and a colour the child picks; it never asks for a name or an age. Each child has its own language, progress and usage times, and they too are kept on the device only.",
+        "Up to six children can play on one device. The app knows each child only by an animal picture and a colour the child picks; it never asks for a name or an age. Each child has its own language, progress and usage times, and they too are kept on the device only.",
         "What a parent chooses to enter, the parent PIN and the email address for the report, also stays on the device only.",
         "So that the parent can see it, the app also keeps the usage times of the last 60 days on the device: minutes in the app, on each letter, in the games, in the zoo and in the room. Times older than 60 days are deleted.",
       ],
@@ -77,7 +77,7 @@ const tr: Policy = {
   title: "Tikotako Gizlilik Politikası",
   description:
     "Çocuklar için harf yazma oyunu Tikotako hiçbir kişisel veri toplamaz, saklamaz ve paylaşmaz.",
-  date: "Yürürlük tarihi: 23 Aralık 2026",
+  date: "Yürürlük tarihi: 27 Aralık 2026",
   intro:
     "Tikotako, 4–7 yaş çocuklar için bir harf yazma oyunudur. DebuggerTR Consulting SIA tarafından geliştirilir.",
   sections: [
@@ -105,7 +105,7 @@ const tr: Policy = {
       title: "Cihazda tutulan bilgiler",
       text: [
         "Seçilen dil, ses ayarı ve oyundaki ilerleme (bitirilen harfler, koleksiyon, tekrar zamanı) yalnızca cihazda tutulur. Bize gönderilmez.",
-        "Bir cihazda en fazla dört çocuk oynayabilir. Uygulama her çocuğu yalnızca çocuğun seçtiği bir hayvan resmi ve bir renkle tanır; adını veya yaşını asla sormaz. Her çocuğun dili, ilerlemesi ve kullanım süreleri ayrıdır ve bunlar da yalnızca cihazda tutulur.",
+        "Bir cihazda en fazla altı çocuk oynayabilir. Uygulama her çocuğu yalnızca çocuğun seçtiği bir hayvan resmi ve bir renkle tanır; adını veya yaşını asla sormaz. Her çocuğun dili, ilerlemesi ve kullanım süreleri ayrıdır ve bunlar da yalnızca cihazda tutulur.",
         "Velinin isteğe bağlı olarak girdiği veli şifresi ve rapor e-posta adresi de yalnızca cihazda kalır.",
         "Velinin görebilmesi için uygulama, son 60 günün kullanım sürelerini de cihazda tutar: uygulamada, her harfte, oyunlarda, hayvanat bahçesinde ve odada geçen dakikalar. Bu süreler 60 günden eski olunca silinir.",
       ],
